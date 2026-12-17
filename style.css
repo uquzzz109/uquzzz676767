@@ -1,0 +1,27 @@
+body {
+	font-family: sans-serif;
+	text-align: center;
+	background: #dff3ea;
+	color: #23403a;
+	padding: 16px;
+}
+#pet {
+	font-size: 120px;
+	margin: 16px;
+}
+#pet img {
+	width: 400px;
+}
+meter {
+	width: 200px;
+	height: 20px;
+}
+button {
+	font-size: 18px;
+	padding: 10px 20px;
+	margin: 6px;
+	border: 2px solid #23403a;
+	border-radius: 12px;
+	background: #ffd966;
+	color: #23403a;
+}
